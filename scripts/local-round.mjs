@@ -20,6 +20,7 @@
 
 import { spawn } from 'node:child_process';
 import fs from 'node:fs';
+import os from 'node:os';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import {
@@ -35,7 +36,7 @@ const ROOT = path.resolve(HERE, '..');
 const SO = path.join(ROOT, 'target/deploy/arena.so');
 const PROGRAM_KEYPAIR = path.join(ROOT, 'target/deploy/arena-keypair.json');
 const RPC = 'http://127.0.0.1:8899';
-const LEDGER = process.env.LEDGER || `/workspace/.val-ledger-${Date.now()}`;
+const LEDGER = process.env.LEDGER || path.join(os.tmpdir(), `val-ledger-${Date.now()}`);
 const TTL = 16;
 const STAKE = 10_000_000n;
 const SEATS = 3;
