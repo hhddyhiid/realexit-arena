@@ -1,0 +1,185 @@
+{
+  "cases": [
+    {
+      "randomness": "0000000000000000000000000000000000000000000000000000000000000000",
+      "roundId": 1,
+      "entrants": 4,
+      "ttl": 24,
+      "shock": {"drainedToken": 3, "drainBps": 4334, "driftBps": [-259, 1298, -1035, -172], "armTick": 10, "gateTick": 19},
+      "shockDigest": "3564544714fa5317b8e5f4e2b2304e3208b5716226df3e10173867ef9ff51391",
+      "orders": [[0, {"player": 0, "token": 3, "bps": 10000}], [20, {"player": 1, "token": 0, "bps": 10000}], [21, {"player": 1, "token": 1, "bps": 7500}], [21, {"player": 2, "token": 3, "bps": 5000}], [23, {"player": 2, "token": 2, "bps": 10000}]],
+      "realized": [8312489578, 15404145249, 11690161199],
+      "winners": [1, 2, 0],
+      "root": "90a838c632fdff51ce33754be0b88a759dd7a1b68ebd86aff0fbfc3a2676c528"
+    },
+    {
+      "randomness": "0000000000000000000000000000000000000000000000000000000000000000",
+      "roundId": 99,
+      "entrants": 4,
+      "ttl": 60,
+      "shock": {"drainedToken": 1, "drainBps": 3384, "driftBps": [382, 1104, 999, -1136], "armTick": 4, "gateTick": 18},
+      "shockDigest": "b3142dc2cfdd9475768a9cc82e7359ee6a8e0211022a804827f664e5a76b107d",
+      "orders": [[0, {"player": 0, "token": 1, "bps": 10000}], [19, {"player": 1, "token": 2, "bps": 10000}], [20, {"player": 1, "token": 3, "bps": 7500}], [20, {"player": 2, "token": 1, "bps": 5000}], [59, {"player": 2, "token": 0, "bps": 10000}]],
+      "realized": [8312489578, 14879395255, 13379771616],
+      "winners": [1, 2, 0],
+      "root": "263ee41511578171f42fcf2aed52be357514748bd1d924ce09576eb0c757b57b"
+    },
+    {
+      "randomness": "0000000000000000000000000000000000000000000000000000000000000000",
+      "roundId": 123456,
+      "entrants": 4,
+      "ttl": 60,
+      "shock": {"drainedToken": 0, "drainBps": 5147, "driftBps": [-363, -1277, 607, -845], "armTick": 25, "gateTick": 50},
+      "shockDigest": "8984a21cf5b31a825362c709e5dcf6e69901e92cdcafb5a57246e92641b260ea",
+      "orders": [[0, {"player": 0, "token": 0, "bps": 10000}], [51, {"player": 1, "token": 1, "bps": 10000}], [52, {"player": 1, "token": 2, "bps": 7500}], [52, {"player": 2, "token": 0, "bps": 5000}], [59, {"player": 2, "token": 3, "bps": 10000}]],
+      "realized": [8312489578, 14204284655, 11662896898],
+      "winners": [1, 2, 0],
+      "root": "32d3836790c9b92bd1e4f1410fa443c6f55603f81f6ff8d44dd5cf4348270456"
+    },
+    {
+      "randomness": "0101010101010101010101010101010101010101010101010101010101010101",
+      "roundId": 1,
+      "entrants": 4,
+      "ttl": 24,
+      "shock": {"drainedToken": 2, "drainBps": 1501, "driftBps": [2102, 2055, -553, 2453], "armTick": 1, "gateTick": 18},
+      "shockDigest": "06afd0dc6adf3f6519e60689f31589bd822e6eb0609377e97d4f73490a19aa7b",
+      "orders": [[0, {"player": 0, "token": 2, "bps": 10000}], [19, {"player": 1, "token": 3, "bps": 10000}], [20, {"player": 1, "token": 0, "bps": 7500}], [20, {"player": 2, "token": 2, "bps": 5000}], [23, {"player": 2, "token": 1, "bps": 10000}]],
+      "realized": [8312489578, 17926632041, 14087473853],
+      "winners": [1, 2, 0],
+      "root": "aa9ccb782af72ea7c1fedf1cb7b318313b8aaa103a0f3208bcdded6db9d5081b"
+    },
+    {
+      "randomness": "0101010101010101010101010101010101010101010101010101010101010101",
+      "roundId": 99,
+      "entrants": 4,
+      "ttl": 60,
+      "shock": {"drainedToken": 1, "drainBps": 4173, "driftBps": [-765, -1778, 184, -690], "armTick": 1, "gateTick": 14},
+      "shockDigest": "cf617e53286167a7a1ad79b337e7972e421cabd18de877d392ccd1feaa9d4fa6",
+      "orders": [[0, {"player": 0, "token": 1, "bps": 10000}], [15, {"player": 1, "token": 2, "bps": 10000}], [16, {"player": 1, "token": 3, "bps": 7500}], [16, {"player": 2, "token": 1, "bps": 5000}], [59, {"player": 2, "token": 0, "bps": 10000}]],
+      "realized": [8312489578, 14536256880, 11274878857],
+      "winners": [1, 2, 0],
+      "root": "53891b3395764e1e2f98e14bde63a6d35c968dc718c10ba2bfb19777d92d6b81"
+    },
+    {
+      "randomness": "0101010101010101010101010101010101010101010101010101010101010101",
+      "roundId": 123456,
+      "entrants": 4,
+      "ttl": 60,
+      "shock": {"drainedToken": 2, "drainBps": 3206, "driftBps": [-586, 129, -686, 1015], "armTick": 17, "gateTick": 21},
+      "shockDigest": "5c377229dee37f131ad9d0c1392b398c201fe063cb89d0f042b0db6e5d0df184",
+      "orders": [[0, {"player": 0, "token": 2, "bps": 10000}], [22, {"player": 1, "token": 3, "bps": 10000}], [23, {"player": 1, "token": 0, "bps": 7500}], [23, {"player": 2, "token": 2, "bps": 5000}], [59, {"player": 2, "token": 1, "bps": 10000}]],
+      "realized": [8312489578, 15228765617, 12477768363],
+      "winners": [1, 2, 0],
+      "root": "035bd96220048a40a99f1601790d8e226d07a8b4ffcb705b9839b942c1122d8c"
+    },
+    {
+      "randomness": "0707070707070707070707070707070707070707070707070707070707070707",
+      "roundId": 1,
+      "entrants": 4,
+      "ttl": 24,
+      "shock": {"drainedToken": 3, "drainBps": 3559, "driftBps": [-584, -1834, 1895, 704], "armTick": 8, "gateTick": 20},
+      "shockDigest": "46e313d206ff994cad7c77c1e096955a15624fcf3586628e596b2a2341e93126",
+      "orders": [[0, {"player": 0, "token": 3, "bps": 10000}], [21, {"player": 1, "token": 0, "bps": 10000}], [22, {"player": 1, "token": 1, "bps": 7500}], [22, {"player": 2, "token": 3, "bps": 5000}], [23, {"player": 2, "token": 2, "bps": 10000}]],
+      "realized": [8312489578, 13244972073, 14340292924],
+      "winners": [2, 1, 0],
+      "root": "bafe61d0fab20e2f4ab1fc09ede3f0072cacee809320f2be02ad23a447722f74"
+    },
+    {
+      "randomness": "0707070707070707070707070707070707070707070707070707070707070707",
+      "roundId": 99,
+      "entrants": 4,
+      "ttl": 60,
+      "shock": {"drainedToken": 3, "drainBps": 2796, "driftBps": [-2302, 1113, 230, 860], "armTick": 20, "gateTick": 56},
+      "shockDigest": "0c68b52367bd95b0bf1886b3aa1e84e9a885b78d8ff66a59f0016e1a385f1ae4",
+      "orders": [[0, {"player": 0, "token": 3, "bps": 10000}], [57, {"player": 1, "token": 0, "bps": 10000}], [58, {"player": 1, "token": 1, "bps": 7500}], [58, {"player": 2, "token": 3, "bps": 5000}], [59, {"player": 2, "token": 2, "bps": 10000}]],
+      "realized": [8312489578, 13710210058, 13218881162],
+      "winners": [1, 2, 0],
+      "root": "9251291eba0a19af4c05110084095bf5a8ace14dd7cc9c9caa9c57c0dcb903c8"
+    },
+    {
+      "randomness": "0707070707070707070707070707070707070707070707070707070707070707",
+      "roundId": 123456,
+      "entrants": 4,
+      "ttl": 60,
+      "shock": {"drainedToken": 0, "drainBps": 5851, "driftBps": [1888, 1750, -1311, -603], "armTick": 1, "gateTick": 7},
+      "shockDigest": "3ef1cc6065cf4a4fda4598f421b7c73edba2e02d8fa79f636a5fd4fdc16a1b0a",
+      "orders": [[0, {"player": 0, "token": 0, "bps": 10000}], [8, {"player": 1, "token": 1, "bps": 10000}], [9, {"player": 1, "token": 2, "bps": 7500}], [9, {"player": 2, "token": 0, "bps": 5000}], [59, {"player": 2, "token": 3, "bps": 10000}]],
+      "realized": [8312489578, 15334981700, 12547055318],
+      "winners": [1, 2, 0],
+      "root": "546f7bd54b7ff716476d4d29df4977b60dee346b0cefb9ad6a0fa0e0099d05a3"
+    },
+    {
+      "randomness": "2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a",
+      "roundId": 1,
+      "entrants": 4,
+      "ttl": 24,
+      "shock": {"drainedToken": 3, "drainBps": 3038, "driftBps": [420, -2222, 822, 1186], "armTick": 11, "gateTick": 14},
+      "shockDigest": "d3cc055db5696bccec5951040b2468064cb80e6ec78d75f2edec3f8bc02280f7",
+      "orders": [[0, {"player": 0, "token": 3, "bps": 10000}], [15, {"player": 1, "token": 0, "bps": 10000}], [16, {"player": 1, "token": 1, "bps": 7500}], [16, {"player": 2, "token": 3, "bps": 5000}], [23, {"player": 2, "token": 2, "bps": 10000}]],
+      "realized": [8312489578, 13770084703, 13778662703],
+      "winners": [2, 1, 0],
+      "root": "5655cd9f30f21c5a1ec380384ba402712224c3571b8a2c0b0334d59c610b2034"
+    },
+    {
+      "randomness": "2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a",
+      "roundId": 99,
+      "entrants": 4,
+      "ttl": 60,
+      "shock": {"drainedToken": 3, "drainBps": 3797, "driftBps": [754, 1188, -1904, 2100], "armTick": 12, "gateTick": 30},
+      "shockDigest": "50c0b2e1fcffa00d41fb80327c75b676fd5d31cf91638774b3983d136548ee9b",
+      "orders": [[0, {"player": 0, "token": 3, "bps": 10000}], [31, {"player": 1, "token": 0, "bps": 10000}], [32, {"player": 1, "token": 1, "bps": 7500}], [32, {"player": 2, "token": 3, "bps": 5000}], [59, {"player": 2, "token": 2, "bps": 10000}]],
+      "realized": [8312489578, 16107805726, 11969453426],
+      "winners": [1, 2, 0],
+      "root": "7c3e5796b320688becac478fe73217d0c048b4e7a970783f752f8e4a6de2eb1b"
+    },
+    {
+      "randomness": "2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a",
+      "roundId": 123456,
+      "entrants": 4,
+      "ttl": 60,
+      "shock": {"drainedToken": 3, "drainBps": 2263, "driftBps": [-1036, -1230, 2286, -1190], "armTick": 6, "gateTick": 30},
+      "shockDigest": "c34a784906a57a3eba0870dfb39bfcf03881f6ddcd65a443657f07dbeb6b3499",
+      "orders": [[0, {"player": 0, "token": 3, "bps": 10000}], [31, {"player": 1, "token": 0, "bps": 10000}], [32, {"player": 1, "token": 1, "bps": 7500}], [32, {"player": 2, "token": 3, "bps": 5000}], [59, {"player": 2, "token": 2, "bps": 10000}]],
+      "realized": [8312489578, 13269997251, 13949806735],
+      "winners": [2, 1, 0],
+      "root": "d062fe29ab58f846ed12e35162ecd3be0acb11432ac0c296a5904630e3c08df3"
+    },
+    {
+      "randomness": "c8c8c8c8c8c8c8c8c8c8c8c8c8c8c8c8c8c8c8c8c8c8c8c8c8c8c8c8c8c8c8c8",
+      "roundId": 1,
+      "entrants": 4,
+      "ttl": 24,
+      "shock": {"drainedToken": 1, "drainBps": 4498, "driftBps": [-407, 1789, -784, -234], "armTick": 3, "gateTick": 11},
+      "shockDigest": "337551fe35caf46f27871024b7cb762228d5f65f4785f3780ef6cbdbc8f3f2d7",
+      "orders": [[0, {"player": 0, "token": 1, "bps": 10000}], [12, {"player": 1, "token": 2, "bps": 10000}], [13, {"player": 1, "token": 3, "bps": 7500}], [13, {"player": 2, "token": 1, "bps": 5000}], [23, {"player": 2, "token": 0, "bps": 10000}]],
+      "realized": [8312489578, 14074325773, 12912172949],
+      "winners": [1, 2, 0],
+      "root": "989059b0ac3ffd612e8c88d33d0f687a8089a1c183888c43b8836a516d6fec77"
+    },
+    {
+      "randomness": "c8c8c8c8c8c8c8c8c8c8c8c8c8c8c8c8c8c8c8c8c8c8c8c8c8c8c8c8c8c8c8c8",
+      "roundId": 99,
+      "entrants": 4,
+      "ttl": 60,
+      "shock": {"drainedToken": 3, "drainBps": 2653, "driftBps": [-399, 1384, -910, 1154], "armTick": 17, "gateTick": 29},
+      "shockDigest": "7a945bd6a05c9f2a74510af8daa1bdac2aa72b792a8d7f60d8d7196d61a742ae",
+      "orders": [[0, {"player": 0, "token": 3, "bps": 10000}], [30, {"player": 1, "token": 0, "bps": 10000}], [31, {"player": 1, "token": 1, "bps": 7500}], [31, {"player": 2, "token": 3, "bps": 5000}], [59, {"player": 2, "token": 2, "bps": 10000}]],
+      "realized": [8312489578, 15348675885, 12478304288],
+      "winners": [1, 2, 0],
+      "root": "8a7ebdf6faed4a027a53696d64a31fb890d372872952c021e5f2ee69ba7d2711"
+    },
+    {
+      "randomness": "c8c8c8c8c8c8c8c8c8c8c8c8c8c8c8c8c8c8c8c8c8c8c8c8c8c8c8c8c8c8c8c8",
+      "roundId": 123456,
+      "entrants": 4,
+      "ttl": 60,
+      "shock": {"drainedToken": 1, "drainBps": 1587, "driftBps": [-980, 1585, -2266, 1366], "armTick": 7, "gateTick": 55},
+      "shockDigest": "4580d1f7308e11e94d9784012e8cc5b514c37b15ec68ad62b42973a374ee5f15",
+      "orders": [[0, {"player": 0, "token": 1, "bps": 10000}], [56, {"player": 1, "token": 2, "bps": 10000}], [57, {"player": 1, "token": 3, "bps": 7500}], [57, {"player": 2, "token": 1, "bps": 5000}], [59, {"player": 2, "token": 0, "bps": 10000}]],
+      "realized": [8312489578, 13890594561, 12682864527],
+      "winners": [1, 2, 0],
+      "root": "ffd74cd5a171996cd8043481956214235a70f08575f93e8e4842a41942a154c7"
+    }
+  ]
+}
+

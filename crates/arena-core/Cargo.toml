@@ -1,0 +1,13 @@
+[package]
+name = "arena-core"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Deterministic market and round engine for RealExit Arena: VRF-derived shocks, constant-product exits, and verifiable replay."
+
+[dependencies]
+sha2 = "0.10"
+
+[dev-dependencies]
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"

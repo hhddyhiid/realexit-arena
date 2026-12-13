@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>RealExit Arena — a provably-fair exit tournament</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<header class="hero">
+  <div class="brand">
+    <span class="dot"></span>
+    <span>RealExit&nbsp;Arena</span>
+  </div>
+  <nav>
+    <a href="#round">The round</a>
+    <a href="#verify">Verify</a>
+    <a href="https://github.com/hhddyhiid/realexit-arena" target="_blank" rel="noreferrer">Code</a>
+  </nav>
+  <h1>Play the market.<br /><em>Not the operator.</em></h1>
+  <p class="lede">
+    Four players, one thin market, one rug drawn by <strong>Solana VRF</strong>.
+    Everybody starts with the same $40,000 book and 24 ticks — ten milliseconds
+    apart — inside a <strong>MagicBlock Ephemeral Rollup</strong>. Whoever banks
+    the most dollars wins the pot. The board is a pure function of the VRF bytes
+    and the order log, so you can re-run it yourself below.
+  </p>
+  <div class="stats" id="headline"></div>
+</header>
+
+<main>
+  <section id="round">
+    <div class="roundhead">
+      <div>
+        <div class="label">Round</div>
+        <div class="big" id="roundId">—</div>
+      </div>
+      <div>
+        <div class="label">Pot</div>
+        <div class="big" id="pot">—</div>
+      </div>
+      <div>
+        <div class="label">Ticks</div>
+        <div class="big" id="ticks">—</div>
+      </div>
+      <div>
+        <div class="label">Committed root</div>
+        <div class="mono small" id="root">—</div>
+      </div>
+    </div>
+
+    <div class="controls">
+      <button id="play" aria-label="play">► Play</button>
+      <input id="scrub" type="range" min="0" max="1" value="0" />
+      <span class="mono" id="tickLabel">tick 0</span>
+    </div>
+
+    <div class="grid">
+      <div class="panel">
+        <h2>Pools</h2>
+        <p class="hint">Bar = depth left in the pool. The quote stays, the depth walks away.</p>
+        <div id="pools" class="pools"></div>
+        <div id="shock" class="shock"></div>
+      </div>
+      <div class="panel">
+        <h2>Board</h2>
+        <p class="hint">Dollars banked out of $40,000. This is the ranking the program pays.</p>
+        <div id="board" class="board"></div>
+      </div>
+      <div class="panel wide">
+        <h2>Tape</h2>
+        <p class="hint">Every fill the rollup executed, in order. All of them are signed by the seat that placed them.</p>
+        <ol id="tape" class="tape"></ol>
+      </div>
+    </div>
+  </section>
+
+  <section id="verify">
+    <h2>Verify this round</h2>
+    <p>
+      The engine below is the same one the program runs, compiled from
+      <code>crates/arena-core</code> and mirrored in
+      <code>web/engine.mjs</code>. Press the button: it takes the VRF output, the
+      basket and the order log, replays all 24 ticks, and compares the state root
+      and every seat's balance with what the rollup committed to Solana.
+    </p>
+    <button id="verifyBtn" class="primary">Recompute the round</button>
+    <pre id="verifyOut" class="verifyout"></pre>
+  </section>
+
+  <section id="how">
+    <h2>Why a rollup, why a VRF</h2>
+    <div class="cards">
+      <article>
+        <h3>VRF, because the market must be unsellable</h3>
+        <p>
+          The shock — which token loses its exit, how much depth disappears, when
+          the gate shuts — is derived from the oracle's 32 bytes and nothing
+          else. The operator cannot pick a friendlier market, a whale cannot buy
+          a better one, and the result is auditable after the fact.
+        </p>
+      </article>
+      <article>
+        <h3>Rollup, because the game is a reflex</h3>
+        <p>
+          24 ticks of trading with several players each, gaslessly, at ten
+          milliseconds a slot. On the base layer that is 400 ms per tick and a
+          fee per order — the gate would close before anybody could react.
+        </p>
+      </article>
+      <article>
+        <h3>The base layer keeps the receipts</h3>
+        <p>
+          Trades happen in the rollup; only the settled board, its state root
+          and the pot come back to Solana. Anyone can re-run the round from the
+          committed root and the public order log.
+        </p>
+      </article>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <span>RealExit Arena · MIT · devnet build</span>
+  <span class="mono" id="programLine"></span>
+</footer>
+
+<script type="module" src="app.js"></script>
+</body>
+</html>

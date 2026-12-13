@@ -1,0 +1,16 @@
+# build artefacts
+target/
+node_modules/
+build/
+dist/
+
+# local keys — never commit
+.keys/
+*.keypair.json
+id.json
+
+# the submission draft carries the payout address; keep it out of the public repo
+submission/
+
+.DS_Store
+*.log

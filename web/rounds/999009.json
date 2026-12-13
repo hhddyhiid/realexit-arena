@@ -1,0 +1,268 @@
+{
+  "programId": "FtdpXVgexWPfBBJuBPRM27QAt6Vy9usPJi3UfGUYAhsL",
+  "cluster": "devnet",
+  "rollup": "https://devnet-as.magicblock.app",
+  "roundId": "999009",
+  "ttl": 24,
+  "basket": [
+    [
+      "1000000",
+      "50000000000",
+      "50000000000"
+    ],
+    [
+      "1000000",
+      "50000000000",
+      "50000000000"
+    ],
+    [
+      "1000000",
+      "50000000000",
+      "50000000000"
+    ],
+    [
+      "1000000",
+      "50000000000",
+      "50000000000"
+    ]
+  ],
+  "randomness": "495d2022e2607b116e7195ce4ce88d3b2ad28463e5225035a7dffc66d8a5c37d",
+  "shock": {
+    "drainedToken": 0,
+    "drainBps": 5949,
+    "driftBps": [
+      1989,
+      -474,
+      539,
+      1956
+    ],
+    "armTick": 6,
+    "gateTick": 17
+  },
+  "shockDigest": "c710626cb2ef03f785ec88766c7db7585b39ee9f60fef718b396dda77f50068b",
+  "orders": [
+    [
+      0,
+      {
+        "player": 0,
+        "token": 0,
+        "bps": 10000
+      }
+    ],
+    [
+      18,
+      {
+        "player": 1,
+        "token": 0,
+        "bps": 10000
+      }
+    ],
+    [
+      18,
+      {
+        "player": 2,
+        "token": 1,
+        "bps": 10000
+      }
+    ],
+    [
+      18,
+      {
+        "player": 3,
+        "token": 1,
+        "bps": 5000
+      }
+    ],
+    [
+      19,
+      {
+        "player": 2,
+        "token": 2,
+        "bps": 10000
+      }
+    ],
+    [
+      20,
+      {
+        "player": 2,
+        "token": 3,
+        "bps": 10000
+      }
+    ],
+    [
+      21,
+      {
+        "player": 3,
+        "token": 1,
+        "bps": 10000
+      }
+    ],
+    [
+      21,
+      {
+        "player": 3,
+        "token": 2,
+        "bps": 10000
+      }
+    ],
+    [
+      21,
+      {
+        "player": 3,
+        "token": 3,
+        "bps": 10000
+      }
+    ],
+    [
+      21,
+      {
+        "player": 3,
+        "token": 0,
+        "bps": 10000
+      }
+    ],
+    [
+      23,
+      {
+        "player": 0,
+        "token": 1,
+        "bps": 10000
+      }
+    ],
+    [
+      23,
+      {
+        "player": 1,
+        "token": 2,
+        "bps": 10000
+      }
+    ]
+  ],
+  "seats": [
+    "GRQ53E2S1X4vQUUYAGFAH7Vh2Fp6gZXDDS83d6QFEXBU",
+    "6TXdqwE3LBiGtHsSJ56hJxDd2K3PketcSSAe95wxwTUy",
+    "FsxgVzCV94FptG5fNMDUWh1NbzQ6rfKDqKSvSx7sMkBA",
+    "7H4sDyJbmh2ZDftDX53MWxsvA6vVGD9UHD7XyU13qZZp"
+  ],
+  "onchain": {
+    "root": "17a17e3fce1071c66169e4a750c2fea9dca79a0d6e281d66560dd301fb8b1e4d",
+    "ranks": [
+      3,
+      2,
+      1,
+      0
+    ],
+    "realized": [
+      "16262672087",
+      "16488935812",
+      "26458545103",
+      "33679804083"
+    ],
+    "position": [
+      [
+        "10000000000",
+        "10000000000",
+        "10000000000",
+        "10000000000"
+      ],
+      [
+        "10000000000",
+        "10000000000",
+        "10000000000",
+        "10000000000"
+      ],
+      [
+        "10000000000",
+        "10000000000",
+        "10000000000",
+        "10000000000"
+      ],
+      [
+        "10000000000",
+        "10000000000",
+        "10000000000",
+        "10000000000"
+      ]
+    ],
+    "remaining": [
+      [
+        "0",
+        "0",
+        "10000000000",
+        "10000000000"
+      ],
+      [
+        "0",
+        "10000000000",
+        "0",
+        "10000000000"
+      ],
+      [
+        "10000000000",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    ],
+    "openPrice": [
+      "1000000",
+      "1000000",
+      "1000000",
+      "1000000"
+    ],
+    "poolToken": [
+      "18498681173",
+      "61198862841",
+      "58674636009",
+      "45727457112"
+    ],
+    "poolQuote": [
+      "22178068859",
+      "40850432233",
+      "42607848457",
+      "54671747724"
+    ]
+  },
+  "signatures": {
+    "requestShock": "4XgZzURvwaZXD7Yjuga5niDAnEq6KzyoF3TcfhVrPxgBfbuD7wxzMKt6XUTu7LKduowwx7WqDTVEULz84RaAy8jQ",
+    "commit": "9XoqdLgcVo8XVkP4bLUenVGJT2wUihcAuNkgP8MNa2fqezwVGDbVa5FrJjEVuia1ZHSVYvch6h3jFpMbwuDMie8",
+    "undelegate": "5habtNw4Pk5vA36hKeWqGHFrEops6Q8jJgWSZwxSSTerEAqBiA2qat7NJWyj571Ex8o417q9YZ1Aocjq2MXThTnH"
+  },
+  "timing": {
+    "ticks": [
+      1472,
+      578,
+      570,
+      571,
+      571,
+      572,
+      573,
+      573,
+      572,
+      571,
+      569,
+      571,
+      571,
+      571,
+      571,
+      570,
+      570,
+      570,
+      576,
+      579,
+      577,
+      576,
+      572,
+      577
+    ],
+    "avgMs": 610.125,
+    "elapsedMs": 19328
+  },
+  "potLamports": "40350200"
+}

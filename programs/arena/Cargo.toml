@@ -1,0 +1,23 @@
+[package]
+name = "arena"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "RealExit Arena — a provably-fair exit tournament on MagicBlock Ephemeral Rollups + Solana VRF."
+
+[lib]
+crate-type = ["cdylib", "lib"]
+name = "arena"
+
+[features]
+default = []
+no-entrypoint = []
+test-inject = []
+
+[dependencies]
+anchor-lang = { version = "=1.2.2", features = ["init-if-needed"] }
+ephemeral-rollups-sdk = { version = "0.18.2", features = ["anchor", "vrf"] }
+arena-core = { path = "../../crates/arena-core" }
+
+[dev-dependencies]
+solana-sdk = "3.0.0"
