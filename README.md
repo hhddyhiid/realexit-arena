@@ -36,6 +36,7 @@ which is what makes the result checkable by anyone, in the browser, in one click
 | Rollup | `devnet-as.magicblock.app` (validator `MAS1Dt9…k57`) |
 | Integration | MagicBlock **Ephemeral Rollup + Solana VRF** (`ephemeral-rollups-sdk 0.18.2`, anchor 1.2.2) |
 | Verified round | `#999009` — 4 seats, 24 ticks, pot 0.0403502 SOL, root `17a17e3f…8b1e4d` |
+| Demo clip | [`docs/demo.mp4`](docs/demo.mp4) — the viewer playing round #999009, then verifying it |
 | Round account | [`93EJtrNNqjTf22SEuafKAuSNXfY4B3X6tTUxVqzLoncy`](https://explorer.solana.com/address/93EJtrNNqjTf22SEuafKAuSNXfY4B3X6tTUxVqzLoncy?cluster=devnet) |
 | Tests | Rust engine 12/12 · engine-parity (Rust ↔ JS) 16/16 · one full devnet round end to end |
 
