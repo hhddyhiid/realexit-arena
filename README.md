@@ -137,6 +137,20 @@ Four seats are funded with 0.03 SOL each, buy in for 0.01 SOL, and play four
 different strategies. The script prints every signature, writes
 `build/round-<id>.json`, and can be verified immediately with `npm run verify`.
 
+### A round with no network at all
+
+`scripts/local-round.mjs` plays the same loop against a local
+`solana-test-validator`, with the shock injected instead of drawn (the program
+ships a `test-inject` feature that compiles `dev_inject_shock` out of the
+deployed build). It needs a validator that starts on a fast disk — on a network
+filesystem the genesis takes minutes to come up — so it is a laptop tool, not a
+CI job:
+
+```bash
+cargo build-sbf --manifest-path programs/arena/Cargo.toml --features test-inject
+node scripts/local-round.mjs
+```
+
 ## The game in one paragraph
 
 Everybody starts with $10,000 of each of four tokens, held in four pools with

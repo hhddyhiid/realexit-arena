@@ -35,7 +35,7 @@ const ROOT = path.resolve(HERE, '..');
 const SO = path.join(ROOT, 'target/deploy/arena.so');
 const PROGRAM_KEYPAIR = path.join(ROOT, 'target/deploy/arena-keypair.json');
 const RPC = 'http://127.0.0.1:8899';
-const LEDGER = path.join(ROOT, 'build/ledger');
+const LEDGER = process.env.LEDGER || `/workspace/.val-ledger-${Date.now()}`;
 const TTL = 16;
 const STAKE = 10_000_000n;
 const SEATS = 3;
@@ -45,7 +45,6 @@ const log = (...a) => console.log(...a);
 async function main() {
   if (!fs.existsSync(SO)) throw new Error(`build the program first: ${SO} missing`);
 
-  fs.rmSync(LEDGER, { recursive: true, force: true });
   fs.mkdirSync(LEDGER, { recursive: true });
 
   log('starting solana-test-validator …');
@@ -59,14 +58,12 @@ async function main() {
     ],
     { stdio: ['ignore', 'ignore', 'pipe'] }
   );
-  validator.stderr.on('data', (d) => {
-    const s = d.toString();
-    if (process.env.VERBOSE) process.stderr.write(s);
-  });
+  const valLog = fs.createWriteStream(path.join(ROOT, 'build/validator.log'));
+  validator.stderr.on('data', (d) => valLog.write(d));
 
   const base = new Connection(RPC, 'confirmed');
   const t0 = Date.now();
-  while (Date.now() - t0 < 60_000) {
+  while (Date.now() - t0 < 180_000) {
     try {
       await base.getSlot();
       break;
@@ -82,6 +79,7 @@ async function main() {
     return kp;
   })();
 
+  log(`validator ready after ${((Date.now() - t0) / 1000).toFixed(1)}s`);
   const airdrop = await base.requestAirdrop(authority.publicKey, 20_000_000_000);
   await base.confirmTransaction(airdrop, 'confirmed');
 
