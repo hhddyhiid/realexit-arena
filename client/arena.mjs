@@ -236,6 +236,15 @@ export function ixPayout({ payer, roundId, winners }) {
   });
 }
 
+/** Test-only instruction: exists only in a `--features test-inject` build. */
+export function ixDevInjectShock({ roundId, randomness }) {
+  return new TransactionInstruction({
+    programId: PROGRAM_ID,
+    keys: [meta(roundPda(roundId), false, true)],
+    data: Buffer.concat([discriminator('dev_inject_shock'), Buffer.from(randomness)]),
+  });
+}
+
 export function ixTransfer({ from, to, lamports }) {
   return SystemProgram.transfer({ fromPubkey: key(from), toPubkey: key(to), lamports: Number(lamports) });
 }

@@ -31,7 +31,7 @@ which is what makes the result checkable by anyone, in the browser, in one click
 | | |
 |---|---|
 | Live viewer | <https://hhddyhiid.github.io/arena/> (press **Recompute the round**) |
-| Code | <https://github.com/hhddyhiid/realexit/tree/arena> |
+| Code | <https://github.com/hhddyhiid/realexit-arena> (MIT) |
 | Program (devnet) | [`FtdpXVgexWPfBBJuBPRM27QAt6Vy9usPJi3UfGUYAhsL`](https://explorer.solana.com/address/FtdpXVgexWPfBBJuBPRM27QAt6Vy9usPJi3UfGUYAhsL?cluster=devnet) |
 | Rollup | `devnet-as.magicblock.app` (validator `MAS1Dt9…k57`) |
 | Integration | MagicBlock **Ephemeral Rollup + Solana VRF** (`ephemeral-rollups-sdk 0.18.2`, anchor 1.2.2) |
@@ -166,12 +166,10 @@ market — the gap between them is the game.
 
 ## CI
 
-`ci/github-actions.yml` is the pipeline: the engine tests, a check that
-`tests/vectors.json` is up to date, the Rust↔JS parity run, and a host
-type-check of the program. It lives outside `.github/workflows/` because the
-GitHub App that published this branch is not allowed to create workflow files —
-copy it to `.github/workflows/ci.yml` (or push it with a personal token) to turn
-it on.
+[`.github/workflows/ci.yml`](.github/workflows/ci.yml) runs on every push: the
+engine tests, a check that `tests/vectors.json` matches the engine, the Rust↔JS
+parity run, and a host type-check of the program. All three jobs are green on
+`main` (engine 32 s, parity 17 s, program 53 s).
 
 ## License
 
