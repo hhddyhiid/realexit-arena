@@ -209,6 +209,7 @@ async function main() {
     rollup: ER_RPC,
     roundId: ROUND_ID.toString(),
     ttl: TTL,
+    potLamports: potBefore.toString(),
     basket: basket.map((t) => t.map(String)),
     randomness: toHex(live.randomness),
     shock: {

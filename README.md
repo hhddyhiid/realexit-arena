@@ -30,10 +30,13 @@ which is what makes the result checkable by anyone, in the browser, in one click
 
 | | |
 |---|---|
+| Live viewer | <https://hhddyhiid.github.io/arena/> (press **Recompute the round**) |
+| Code | <https://github.com/hhddyhiid/realexit/tree/arena> |
 | Program (devnet) | [`FtdpXVgexWPfBBJuBPRM27QAt6Vy9usPJi3UfGUYAhsL`](https://explorer.solana.com/address/FtdpXVgexWPfBBJuBPRM27QAt6Vy9usPJi3UfGUYAhsL?cluster=devnet) |
 | Rollup | `devnet-as.magicblock.app` (validator `MAS1Dt9…k57`) |
 | Integration | MagicBlock **Ephemeral Rollup + Solana VRF** (`ephemeral-rollups-sdk 0.18.2`, anchor 1.2.2) |
 | Verified round | `#999009` — 4 seats, 24 ticks, pot 0.0403502 SOL, root `17a17e3f…8b1e4d` |
+| Round account | [`93EJtrNNqjTf22SEuafKAuSNXfY4B3X6tTUxVqzLoncy`](https://explorer.solana.com/address/93EJtrNNqjTf22SEuafKAuSNXfY4B3X6tTUxVqzLoncy?cluster=devnet) |
 | Tests | Rust engine 12/12 · engine-parity (Rust ↔ JS) 16/16 · one full devnet round end to end |
 
 The round in `web/rounds/999009.json` was played on devnet, settled in the
